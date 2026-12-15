@@ -25,6 +25,14 @@ header {
     border-bottom: 1px solid #d6cfc0;
 }
 
+img {
+    max-width: 450px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 4px;
+}
+
 header h1 {
     font-size: 2rem;
     letter-spacing: 0.5px;
