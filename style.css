@@ -7,9 +7,10 @@
 body{
     background-color: #f4f0e6;
     background-image: url("images/papel.jpg");
-    background-repeat: repeat;
-    background-size: 500px auto;
-    background-position: top left;
+     background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center top;
+    background-attachment: fixed;
     color: #292621;
     font-family: Georgia, "Times New Roman", Times, serif;
     font-size: 17px;
@@ -99,7 +100,7 @@ h3 {
 }
 
 .personagem {
-    background-color: #faf7f2;
+    background-color: #ebeae8b0;
     border: 1px solid #D6CFC0;
     padding: 20px;
     transition: transform 0.25s ease, box-shadow 0.25s ease;
